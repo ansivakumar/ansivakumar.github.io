@@ -117,7 +117,7 @@
     <figure>
       <picture>
         <source srcset="media/field-orchard.webp" type="image/webp">
-        <img src="media/field-orchard.jpg" width="760" height="1013" loading="lazy" decoding="async"
+        <img src="media/field-orchard.jpg" width="840" height="806" loading="lazy" decoding="async"
              alt="An under-canopy robot driving between rows of an apple orchard under hail netting.">
       </picture>
       <figcaption>The under-canopy robot running between rows in an apple orchard.</figcaption>
@@ -135,7 +135,7 @@
     <figure>
       <picture>
         <source srcset="media/field-corn-tablet.webp" type="image/webp">
-        <img src="media/field-corn-tablet.jpg" width="760" height="1013" loading="lazy" decoding="async"
+        <img src="media/field-corn-tablet.jpg" width="840" height="918" loading="lazy" decoding="async"
              alt="Checking a run on a tablet beside the robot, standing in a corn row at head height.">
       </picture>
       <figcaption>Checking a run from inside the canopy, mid-season corn.</figcaption>
@@ -144,10 +144,10 @@
     <figure>
       <picture>
         <source srcset="media/field-day.webp" type="image/webp">
-        <img src="media/field-day.jpg" width="840" height="630" loading="lazy" decoding="async"
-             alt="A robot parked on the grass at the edge of a corn field, with a car boot open alongside it.">
+        <img src="media/field-day.jpg" width="840" height="689" loading="lazy" decoding="async"
+             alt="Arun Narenthiran Sivakumar working on a laptop in the open boot of a car at the edge of a corn field, with the robot on the grass alongside.">
       </picture>
-      <figcaption>Between runs at the edge of a corn field.</figcaption>
+      <figcaption>Running the robot from the boot of a car at the edge of a corn field.</figcaption>
     </figure>
   </div>
 </section>
@@ -182,10 +182,22 @@
       <h3 class="role-entry__org">University of Illinois Urbana-Champaign</h3>
       <span class="role-entry__dates">2019 — 2025</span>
     </div>
-    <p class="role-entry__title">PhD, Computer Science</p>
+    <p class="role-entry__title">Robotics PhD Researcher</p>
     <ul>
-      <li>Learning-based visual navigation for under-canopy agricultural robots; 100+ acres
-      of autonomous field operation</li>
+      <li>Developed learning-based visual navigation for under-canopy agricultural
+      robots across three generations: end-to-end policies (RSS 2021), interpretable
+      semantic-keypoint representations (RSS 2024), and self-supervised test-time
+      adaptation with vision foundation models (IROS 2026)</li>
+      <li>Led large-scale field deployments, autonomously planting over 100 acres of
+      cover crops under the corn canopy across multi-kilometer autonomous runs</li>
+      <li>Owned the full pipeline: data collection and labeling, training, offline and
+      closed-loop evaluation, on-robot deployment on NVIDIA Jetson, and failure analysis</li>
+      <li>Improved robustness to lighting, crop density, and seasonal appearance shift
+      using self-supervised and learning-based adaptation; the live field demo was an
+      Outstanding Demo Paper Award Finalist at RSS 2024</li>
+      <li>Collaborated across 10+ published projects spanning traversability estimation,
+      SLAM and dataset infrastructure, proactive anomaly detection, and learned
+      navigation policies</li>
       <li>Advisor: <a href="http://daslab.illinois.edu/index.html#girish">Prof. Girish Chowdhary</a></li>
     </ul>
   </div>
@@ -206,7 +218,7 @@
       <div class="pub__foot">
         <details class="abs">
           <summary>abstract</summary>
-          <div class="abs__body"><p>Under-canopy agricultural robots can enable various applications like precise monitoring, spraying, weeding, and plant manipulation tasks throughout the growing season. Autonomous navigation under the canopy is challenging due to the degradation in accuracy of RTK-GPS and the large variability in the visual appearance of the scene over time. In prior work, we developed a supervised learning-based perception system with semantic keypoint representation and deployed this in various field conditions. A large number of failures of this system can be attributed to the inability of the perception model to adapt to the domain shift encountered during deployment. In this paper, we propose a self-supervised online adaptation method for adapting the semantic keypoint representation using a visual foundational model, geometric prior, and pseudo labeling. Our preliminary experiments show that with minimal data and fine-tuning of parameters, the keypoint prediction model trained with labels on the source domain can be adapted in a self-supervised manner to various challenging target domains onboard the robot computer using our method. This can enable fully autonomous row-following capability in under-canopy robots across fields and crops without requiring human intervention.</p></div>
+          <div class="abs__body"><p>Under-canopy agricultural robots can enable various applications like precise monitoring, spraying, weeding, and plant manipulation tasks throughout the growing season. Autonomous navigation under the canopy is challenging due to the degradation in accuracy of RTK-GPS and the large variability in the visual appearance of the scene over time. Prior work commonly relies on supervised learning-based perception systems, such as semantic keypoint representations, but many failures arise from the model’s inability to adapt to domain shifts during deployment in diverse field conditions. We propose a self-supervised test-time adaptation method that leverages vision foundation model features and a geometric prior-based pseudo-labeling criterion to adapt the keypoint representation. Our experiments show that with a small amount of unlabeled data, the keypoint prediction model from the source domain can be adapted in a self-supervised manner to various challenging target domains using our method on an embedded computer.</p></div>
         </details>
       </div>
     </div>
