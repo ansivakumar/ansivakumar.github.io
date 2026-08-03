@@ -78,11 +78,13 @@
 <section class="section">
   <h2 class="section__title">Field Deployment</h2>
 
-  <!-- No autoplay: the clip carries a poster frame and a play control, and
-       preload="none" means it costs nothing until someone asks for it. That
-       also satisfies prefers-reduced-motion without a special case. -->
+  <!-- The clip loops on its own, driven by the script at the end of the page
+       rather than an autoplay attribute, so it can be held back when the
+       visitor asks for reduced motion. Controls stay: content that starts by
+       itself and runs longer than five seconds needs a way to stop it. With
+       scripting off it falls back to a poster frame and a play button. -->
   <figure class="media-hero">
-    <video controls muted loop playsinline preload="none"
+    <video id="deploy-clip" controls muted loop playsinline preload="none"
            poster="media/solar-deployment-poster.jpg" width="960" height="540">
       <source src="media/solar-deployment.mp4" type="video/mp4">
       <p>This browser cannot play the clip.
@@ -441,5 +443,34 @@
 
 </div>
 
+<script>
+// Loop the deployment clip without an autoplay attribute, so it can be held
+// back for prefers-reduced-motion and only fetched once it is actually on
+// screen. If the visitor touches the controls, hand the clip over to them and
+// stop steering it.
+(function () {
+  var v = document.getElementById('deploy-clip');
+  if (!v || !window.IntersectionObserver || !window.matchMedia) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  var handedOver = false;
+  ['click', 'keydown'].forEach(function (e) {
+    v.addEventListener(e, function () { handedOver = true; });
+  });
+
+  new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (handedOver) return;
+      if (entry.isIntersecting) {
+        v.preload = 'auto';
+        var p = v.play();
+        if (p) p.catch(function () {});   // blocked autoplay just leaves the poster up
+      } else if (!v.paused) {
+        v.pause();
+      }
+    });
+  }, { threshold: 0.2 }).observe(v);
+})();
+</script>
 </body>
 </html>
