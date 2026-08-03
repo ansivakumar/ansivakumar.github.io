@@ -52,15 +52,13 @@
     </picture>
   </div>
 
-  <p class="role"><span>Founding Robotics &amp; Autonomy Engineer, Aonics</span>
+  <p class="role"><span>Founding Engineer, Robotics &amp; Autonomy, Aonics</span>
   <span>PhD in Computer Science, University of Illinois Urbana-Champaign</span></p>
 
   <ul class="contact">
     <li><a href="https://scholar.google.com/citations?user=peIOOn8AAAAJ&amp;hl=en">Google Scholar</a></li>
     <li><a href="https://www.linkedin.com/in/arunnarenthiran/">LinkedIn</a></li>
     <li><a href="mailto:arunnarenvs@gmail.com">arunnarenvs@gmail.com</a></li>
-    <!-- TODO(asset): <li><a href="papers/cv.pdf">CV</a></li> once the public CV PDF is provided.
-         TODO(asset): GitHub link once a handle is provided. -->
   </ul>
 </header>
 
@@ -71,11 +69,12 @@
   advised by <a href="http://daslab.illinois.edu/index.html#girish">Prof. Girish Chowdhary</a>.</p>
 
   <p>My work is on learning-based robot systems that work reliably in unstructured,
-  real-world environments: visual navigation under distribution shift, vision foundation
-  model representations, and self-supervised test-time adaptation. I am most interested in
-  how general-purpose visual representations can be cheaply and safely specialized for the
-  precision that real deployments demand — increasingly through learned manipulation
-  policies.</p>
+  real-world environments. Both halves come back to the same thing: learned systems
+  degrade when deployment conditions drift, and I am interested in what it takes to close
+  that gap, through representations that exploit the structure of the scene and task, and
+  through adaptation at deployment time. My focus areas are robot perception, robot
+  learning, self-supervised learning, test-time adaptation, and continual learning,
+  increasingly toward learned manipulation.</p>
 </div>
 
 <section class="section">
@@ -114,14 +113,6 @@
       <figcaption>Predicted keypoints steering the robot down a corn row, shown beside the onboard camera feed (2× speed).</figcaption>
     </figure>
 
-    <figure>
-      <picture>
-        <source srcset="media/field-orchard.webp" type="image/webp">
-        <img src="media/field-orchard.jpg" width="840" height="806" loading="lazy" decoding="async"
-             alt="An under-canopy robot driving between rows of an apple orchard under hail netting.">
-      </picture>
-      <figcaption>The under-canopy robot running between rows in an apple orchard.</figcaption>
-    </figure>
 
     <figure>
       <picture>
@@ -158,21 +149,23 @@
   <div class="role-entry">
     <div class="role-entry__head">
       <h3 class="role-entry__org">Aonics <span class="role-entry__aka">(formerly TerraWise)</span></h3>
-      <span class="role-entry__dates">2025 — present</span>
+      <span class="role-entry__dates">2025 – present</span>
     </div>
-    <p class="role-entry__title">Founding Robotics &amp; Autonomy Engineer</p>
+    <p class="role-entry__title">Founding Engineer, Robotics &amp; Autonomy</p>
     <ul>
-      <li>Architected the autonomy stack from scratch and led pilot deployments across
-      multiple customer sites for autonomous inspection of utility-scale solar farms</li>
-      <li>Perception across industrial RGB, depth, 3D LiDAR, and thermal — sensor selection,
-      calibration, and system integration, plus LiDAR compression for bandwidth-limited
-      satellite links</li>
-      <li>Built a high-fidelity Isaac Sim evaluation suite covering terrain, structure, and
-      layout variation</li>
+      <li>Employee #1. Architected the autonomy stack from scratch for ground robots
+      performing autonomous inspection of utility-scale solar farms</li>
+      <li>Deployed and iterated on the system in the field across 10+ site visits in the
+      past year</li>
+      <li>Sensor selection under cost and performance constraints across RGB, depth, and
+      thermal cameras plus 3D LiDAR; built the system integration and calibration
+      workflow, along with data compression</li>
+      <li>Built a high-fidelity Isaac Sim evaluation suite covering terrain, structure,
+      and layout variation</li>
       <li>Launched a second product line: QA/QC of installed pile geometry at solar
       construction sites, estimating as-built deviation from spec using 3D LiDAR</li>
-      <li>Mentored a computer vision engineer on RGB and thermal anomaly detection and the
-      robot-to-cloud data pipeline</li>
+      <li>Mentored junior robotics and computer vision engineers on RGB and thermal
+      anomaly detection and the robot-to-cloud data pipeline</li>
       <li>Team named Startup of the Year at RE+ 2025</li>
     </ul>
   </div>
@@ -180,24 +173,24 @@
   <div class="role-entry">
     <div class="role-entry__head">
       <h3 class="role-entry__org">University of Illinois Urbana-Champaign</h3>
-      <span class="role-entry__dates">2019 — 2025</span>
+      <span class="role-entry__dates">2019 – 2025</span>
     </div>
     <p class="role-entry__title">Robotics PhD Researcher</p>
     <ul>
-      <li>Developed learning-based visual navigation for under-canopy agricultural
-      robots across three generations: end-to-end policies (RSS 2021), interpretable
-      semantic-keypoint representations (RSS 2024), and self-supervised test-time
-      adaptation with vision foundation models (IROS 2026)</li>
-      <li>Led large-scale field deployments, autonomously planting over 100 acres of
-      cover crops under the corn canopy across multi-kilometer autonomous runs</li>
+      <li>Established learning-based visual navigation from a monocular camera in
+      under-canopy environments, where 2D LiDAR and classical vision methods were
+      previously the state of the art</li>
+      <li>Three generations of work: end-to-end learned affordance perception feeding a
+      model-based controller (RSS 2021), semantic keypoint representations that are
+      interpretable and robust to calibration changes (RSS 2024), and self-supervised
+      test-time adaptation with vision foundation model features (IROS 2026)</li>
+      <li>Led large-scale field deployments, autonomously planting over 100 acres of cover
+      crops under the corn canopy across multi-kilometer autonomous runs</li>
       <li>Owned the full pipeline: data collection and labeling, training, offline and
-      closed-loop evaluation, on-robot deployment on NVIDIA Jetson, and failure analysis</li>
-      <li>Improved robustness to lighting, crop density, and seasonal appearance shift
-      using self-supervised and learning-based adaptation; the live field demo was an
-      Outstanding Demo Paper Award Finalist at RSS 2024</li>
-      <li>Collaborated across 10+ published projects spanning traversability estimation,
-      SLAM and dataset infrastructure, proactive anomaly detection, and learned
-      navigation policies</li>
+      closed-loop field evaluation, on-robot deployment on NVIDIA Jetson, and failure
+      analysis</li>
+      <li>Published at RSS, ICRA, IROS, RA-L, and IJRR; RSS 2024 work selected as an
+      Outstanding Demo Paper Award Finalist</li>
       <li>Advisor: <a href="http://daslab.illinois.edu/index.html#girish">Prof. Girish Chowdhary</a></li>
     </ul>
   </div>
