@@ -122,6 +122,14 @@ summary:focus-visible {
   letter-spacing: 0.01em;
 }
 
+/* Each line is its own block, and balanced wrapping keeps the institution name
+   from breaking to leave one orphaned word on a second line. */
+.role span {
+  display: block;
+  text-wrap: pretty;
+  text-wrap: balance;
+}
+
 .contact {
   margin: 1.1rem 0 0;
   padding: 0;
@@ -157,21 +165,26 @@ summary:focus-visible {
 
 /* --- deployment media ------------------------------------------- */
 
-.media-grid {
-  display: grid;
-  gap: 1.5rem;
-  grid-template-columns: 1fr;
-}
+/* The deployment media mixes 16:9 clips, portrait phone shots and a square
+   frame. CSS columns let each keep its own aspect ratio instead of forcing a
+   destructive crop or leaving ragged holes in a row-aligned grid. */
+.media-grid { column-count: 1; }
 
-/* Two across, so the four deployment clips sit in a 2x2 block and each is big
-   enough to actually read. */
 @media (min-width: 40em) {
-  .media-grid { grid-template-columns: repeat(2, 1fr); gap: 1.75rem 1.5rem; }
+  .media-grid { column-count: 2; column-gap: 1.5rem; }
 }
 
-.media-grid figure { margin: 0; }
+.media-grid figure {
+  margin: 0 0 1.5rem;
+  break-inside: avoid;
+  -webkit-column-break-inside: avoid;
+}
 
-.media-grid img {
+.media-hero { margin: 0 0 1.75rem; }
+
+.media-grid img,
+.media-hero img,
+.media-hero video {
   display: block;
   width: 100%;
   height: auto;
@@ -179,7 +192,8 @@ summary:focus-visible {
   background: var(--surface);
 }
 
-.media-grid figcaption {
+.media-grid figcaption,
+.media-hero figcaption {
   margin-top: 0.55rem;
   font-size: 0.85rem;
   line-height: 1.45;

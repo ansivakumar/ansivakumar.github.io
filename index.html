@@ -17,12 +17,15 @@
 <meta property="og:title" content="Arun Narenthiran Sivakumar">
 <meta property="og:description" content="Robotics and autonomy engineer and UIUC Computer Science PhD working on learning-based robot systems: visual navigation under distribution shift, robot perception, and reliable field deployment.">
 <meta property="og:url" content="https://www.arunnarenthiran.com/">
-<!-- TODO(asset): og:image + twitter:card="summary_large_image" go here once the
-     solar-site field deployment photo is available, cropped to 1200x630.
-     Deliberately omitted rather than substituted - see work order 6.2. -->
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://www.arunnarenthiran.com/media/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Arun Narenthiran Sivakumar beside an inspection robot on a utility-scale solar site.">
+
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Arun Narenthiran Sivakumar">
 <meta name="twitter:description" content="Robotics and autonomy engineer working on learning-based robot systems that hold up in the field.">
+<meta name="twitter:image" content="https://www.arunnarenthiran.com/media/og-card.jpg">
 
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="32x32">
@@ -49,8 +52,8 @@
     </picture>
   </div>
 
-  <p class="role">Founding Robotics &amp; Autonomy Engineer, Aonics<br>
-  PhD, Computer Science, University of Illinois Urbana-Champaign&nbsp;(UIUC)</p>
+  <p class="role"><span>Founding Robotics &amp; Autonomy Engineer, Aonics</span>
+  <span>PhD in Computer Science, University of Illinois Urbana-Champaign</span></p>
 
   <ul class="contact">
     <li><a href="https://scholar.google.com/citations?user=peIOOn8AAAAJ&amp;hl=en">Google Scholar</a></li>
@@ -78,23 +81,30 @@
 <section class="section">
   <h2 class="section__title">Field Deployment</h2>
 
-  <!-- Grid is 2x2 on desktop. Slot 1 is reserved for the solar-farm deployment
-       video; uncomment the block below and drop in media/solar-deploy.{mp4,webm}
-       plus a poster frame once the encoded file is ready and cleared for public
-       posting. The three clips that follow are from the PhD years. -->
+  <!-- No autoplay: the clip carries a poster frame and a play control, and
+       preload="none" means it costs nothing until someone asks for it. That
+       also satisfies prefers-reduced-motion without a special case. -->
+  <figure class="media-hero">
+    <video controls muted loop playsinline preload="none"
+           poster="media/solar-deployment-poster.jpg" width="960" height="540">
+      <source src="media/solar-deployment.mp4" type="video/mp4">
+      <p>This browser cannot play the clip.
+      <a href="media/solar-deployment.mp4">Download it instead.</a></p>
+    </video>
+    <figcaption>An inspection robot running autonomously between array rows at a
+    utility-scale solar site.</figcaption>
+  </figure>
 
   <div class="media-grid">
-
-    <!--
     <figure>
-      <video width="400" height="225" poster="media/solar-deploy-poster.webp"
-             muted playsinline loop controls preload="none">
-        <source src="media/solar-deploy.webm" type="video/webm">
-        <source src="media/solar-deploy.mp4" type="video/mp4">
-      </video>
-      <figcaption>CAPTION DESCRIBING WHAT THE ROBOT IS DOING.</figcaption>
+      <picture>
+        <source srcset="media/solar-site.webp" type="image/webp">
+        <img src="media/solar-site.jpg" width="840" height="840" loading="lazy" decoding="async"
+             alt="Arun Narenthiran Sivakumar crouched beside the inspection robot on a solar site, in hard hat and hi-vis, holding a tablet.">
+      </picture>
+      <figcaption>On site with the inspection robot at a utility-scale solar farm.</figcaption>
     </figure>
-    -->
+
     <figure>
       <picture>
         <source media="(prefers-reduced-motion: reduce)" srcset="media/field-keypoints-still.webp">
@@ -106,11 +116,11 @@
 
     <figure>
       <picture>
-        <source media="(prefers-reduced-motion: reduce)" srcset="media/field-soybean-still.webp">
-        <img src="media/field-soybean.webp" width="400" height="225" loading="lazy" decoding="async"
-             alt="A compact ground robot driving autonomously beneath a dense soybean canopy.">
+        <source srcset="media/field-orchard.webp" type="image/webp">
+        <img src="media/field-orchard.jpg" width="760" height="1013" loading="lazy" decoding="async"
+             alt="An under-canopy robot driving between rows of an apple orchard under hail netting.">
       </picture>
-      <figcaption>Autonomous row following under a closed soybean canopy.</figcaption>
+      <figcaption>The under-canopy robot running between rows in an apple orchard.</figcaption>
     </figure>
 
     <figure>
@@ -120,6 +130,24 @@
              alt="The robot pushing through dense corn stalks and residue that heavily occlude its camera.">
       </picture>
       <figcaption>Pushing through dense stalks and residue that heavily occlude the camera.</figcaption>
+    </figure>
+
+    <figure>
+      <picture>
+        <source srcset="media/field-corn-tablet.webp" type="image/webp">
+        <img src="media/field-corn-tablet.jpg" width="760" height="1013" loading="lazy" decoding="async"
+             alt="Checking a run on a tablet beside the robot, standing in a corn row at head height.">
+      </picture>
+      <figcaption>Checking a run from inside the canopy, mid-season corn.</figcaption>
+    </figure>
+
+    <figure>
+      <picture>
+        <source srcset="media/field-day.webp" type="image/webp">
+        <img src="media/field-day.jpg" width="840" height="630" loading="lazy" decoding="async"
+             alt="A robot parked on the grass at the edge of a corn field, with a car boot open alongside it.">
+      </picture>
+      <figcaption>Between runs at the edge of a corn field.</figcaption>
     </figure>
   </div>
 </section>
