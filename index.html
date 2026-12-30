@@ -1,214 +1,61 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
 <title>Arun Narenthiran Sivakumar</title>
-
+<meta name="description" content="Robotics researcher at Industrial Next working on robot learning, Real2Sim2Real, and robust perception.">
 <meta name="author" content="Arun Narenthiran Sivakumar">
-<meta name="description" content="Robotics and autonomy engineer and UIUC Computer Science PhD working on learning-based robot systems: visual navigation under distribution shift, robot perception, and reliable field deployment.">
-
 <link rel="canonical" href="https://www.arunnarenthiran.com/">
-
 <meta property="og:type" content="profile">
-<meta property="og:site_name" content="Arun Narenthiran Sivakumar">
 <meta property="og:title" content="Arun Narenthiran Sivakumar">
-<meta property="og:description" content="Robotics and autonomy engineer and UIUC Computer Science PhD working on learning-based robot systems: visual navigation under distribution shift, robot perception, and reliable field deployment.">
+<meta property="og:site_name" content="Arun Narenthiran Sivakumar">
+<meta property="og:description" content="Robotics researcher at Industrial Next working on robot learning, Real2Sim2Real, and robust perception.">
 <meta property="og:url" content="https://www.arunnarenthiran.com/">
-<meta property="og:image" content="https://www.arunnarenthiran.com/media/og-card.jpg">
+<meta property="og:image" content="https://www.arunnarenthiran.com/media/research-og-card.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Arun Narenthiran Sivakumar beside an inspection robot on a utility-scale solar site.">
-
+<meta property="og:image:alt" content="Arun Narenthiran Sivakumar, robotics researcher">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Arun Narenthiran Sivakumar">
-<meta name="twitter:description" content="Robotics and autonomy engineer working on learning-based robot systems that hold up in the field.">
-<meta name="twitter:image" content="https://www.arunnarenthiran.com/media/og-card.jpg">
-
+<meta name="twitter:description" content="Robotics researcher at Industrial Next working on robot learning, Real2Sim2Real, and robust perception.">
+<meta name="twitter:image" content="https://www.arunnarenthiran.com/media/research-og-card.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-
 <link rel="stylesheet" href="stylesheet.css">
 </head>
-
 <body>
-<div class="page">
-
-<!-- Source order is name, photo, then the rest. On desktop the photo floats
-     right from below the name, so the name always gets a full-width line and
-     the role, links and bio wrap beside the portrait and run on underneath it.
-     On mobile the flex order puts the photo back on top. -->
+<main class="page">
 <header class="masthead">
-  <h1 class="name">Arun Narenthiran Sivakumar</h1>
-
-  <div class="masthead__photo">
-    <picture>
-      <source srcset="media/arun.webp" type="image/webp">
-      <img src="media/arun.jpg" width="512" height="512"
-           alt="Arun Narenthiran Sivakumar">
-    </picture>
+  <div class="intro">
+    <h1>Arun Narenthiran Sivakumar</h1>
+    <p>I'm a Member of Technical Staff at <a href="https://industrialnext.ai/">Industrial Next</a>, working on robot learning and Real2Sim2Real for contact-rich manipulation.</p>
+    <p>I received my PhD in Computer Science from the <a href="https://illinois.edu/">University of Illinois Urbana-Champaign</a>, advised by <a href="http://daslab.illinois.edu/index.html#girish">Girish Chowdhary</a>. I was previously a founding engineer at <a href="https://aonics.ai/">Aonics</a>, where I built the autonomy stack for solar inspection robots.</p>
+    <nav aria-label="Profile links" class="contact"><a href="mailto:arunnarenvs@gmail.com">Email</a><span>/</span><a href="https://scholar.google.com/citations?user=peIOOn8AAAAJ&amp;hl=en">Scholar</a><span>/</span><a href="https://www.linkedin.com/in/arunnarenthiran/">LinkedIn</a><span>/</span><a href="https://github.com/ansivakumar">GitHub</a></nav>
   </div>
-
-  <p class="role"><span>Founding Engineer, Robotics &amp; Autonomy, Aonics</span>
-  <span>PhD in Computer Science, University of Illinois Urbana-Champaign</span></p>
-
-  <ul class="contact">
-    <li><a href="https://scholar.google.com/citations?user=peIOOn8AAAAJ&amp;hl=en">Google Scholar</a></li>
-    <li><a href="https://www.linkedin.com/in/arunnarenthiran/">LinkedIn</a></li>
-    <li><a href="mailto:arunnarenvs@gmail.com">arunnarenvs@gmail.com</a></li>
-  </ul>
+  <picture class="portrait">
+    <source srcset="media/arun.webp" type="image/webp">
+    <img src="media/arun.jpg" alt="Arun Narenthiran Sivakumar" width="512" height="512">
+  </picture>
 </header>
-
-<div class="bio">
-  <p>I am the Founding Engineer for Robotics and Autonomy at Aonics, where as employee #1 I built the autonomy stack for ground robots that inspect utility-scale solar farms. I received
-  my PhD in Computer Science from the University of Illinois Urbana-Champaign,
-  advised by <a href="http://daslab.illinois.edu/index.html#girish">Prof. Girish Chowdhary</a>.</p>
-
-  <p>My work is on learning-based robot systems that work reliably in unstructured,
-  real-world environments. Learned systems
-  degrade when deployment conditions drift, and I am interested in what it takes to close
-  that gap, through representations that exploit the structure of the scene and task, and
-  through adaptation at deployment time. My focus areas are robot perception, robot
-  learning, self-supervised learning, test-time adaptation, and continual learning.</p>
-</div>
-
-<section class="section">
-  <h2 class="section__title">Field Deployment</h2>
-
-  <!-- The clip loops on its own, driven by the script at the end of the page
-       rather than an autoplay attribute, so it can be held back when the
-       visitor asks for reduced motion. Controls stay: content that starts by
-       itself and runs longer than five seconds needs a way to stop it. With
-       scripting off it falls back to a poster frame and a play button. -->
-  <figure class="media-hero">
-    <video id="deploy-clip" controls muted loop playsinline preload="none"
-           poster="media/solar-deployment-poster.jpg" width="960" height="540">
-      <source src="media/solar-deployment.mp4" type="video/mp4">
-      <p>This browser cannot play the clip.
-      <a href="media/solar-deployment.mp4">Download it instead.</a></p>
-    </video>
-    <figcaption>An inspection robot running autonomously between rows of solar panels at a
-    utility-scale solar site.</figcaption>
-  </figure>
-
-  <div class="media-grid">
-    <figure>
-      <picture>
-        <source srcset="media/solar-site.webp" type="image/webp">
-        <img src="media/solar-site.jpg" width="840" height="840" loading="lazy" decoding="async"
-             alt="Arun Narenthiran Sivakumar crouched beside the inspection robot on a solar site, in hard hat and hi-vis, holding a tablet.">
-      </picture>
-      <figcaption>On site with the inspection robot at a utility-scale solar farm.</figcaption>
-    </figure>
-
-    <figure>
-      <picture>
-        <source media="(prefers-reduced-motion: reduce)" srcset="media/field-keypoints-still.webp">
-        <img src="media/field-keypoints.webp" width="400" height="225" loading="lazy" decoding="async"
-             alt="Split view: the robot's onboard camera feed beside predicted row keypoints used to steer it through corn.">
-      </picture>
-      <figcaption>Predicted keypoints steering the robot down a corn row (2× speed).</figcaption>
-    </figure>
-
-
-    <figure>
-      <picture>
-        <source media="(prefers-reduced-motion: reduce)" srcset="media/field-corn-still.webp">
-        <img src="media/field-corn.webp" width="400" height="225" loading="lazy" decoding="async"
-             alt="The robot pushing through dense corn stalks and residue that heavily occlude its camera.">
-      </picture>
-      <figcaption>Robot navigating through dense stalks and residue that heavily occlude the camera.</figcaption>
-    </figure>
-
-    <figure>
-      <picture>
-        <source srcset="media/field-corn-tablet.webp" type="image/webp">
-        <img src="media/field-corn-tablet.jpg" width="840" height="918" loading="lazy" decoding="async"
-             alt="Checking a run on a tablet beside the robot, standing in a corn row at head height.">
-      </picture>
-      <figcaption>Field test inside the canopy, mid-season corn.</figcaption>
-    </figure>
-
-    <figure>
-      <picture>
-        <source srcset="media/field-day.webp" type="image/webp">
-        <img src="media/field-day.jpg" width="840" height="689" loading="lazy" decoding="async"
-             alt="Arun Narenthiran Sivakumar working on a laptop in the open boot of a car at the edge of a corn field, with the robot on the grass alongside.">
-      </picture>
-      <figcaption>Debugging the robot at the edge of a corn field.</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section class="section">
-  <h2 class="section__title">Experience</h2>
-
-  <div class="role-entry">
-    <div class="role-entry__head">
-      <h3 class="role-entry__org">Aonics <span class="role-entry__aka">(formerly TerraWise)</span></h3>
-      <span class="role-entry__dates">2025 – present</span>
-    </div>
-    <p class="role-entry__title">Founding Engineer, Robotics &amp; Autonomy</p>
-    <ul>
-      <li>Employee #1. Architected the autonomy stack from scratch for ground robots
-      performing autonomous inspection of utility-scale solar farms</li>
-      <li>Deployed and iterated on the system in the field across 10+ site visits in the
-      past year</li>
-      <li>Sensor selection under cost and performance constraints across RGB, depth, and
-      thermal cameras plus 3D LiDAR; built the system integration and calibration
-      workflow, along with data compression</li>
-      <li>Built a high-fidelity Isaac Sim evaluation suite covering terrain, structure,
-      and layout variation</li>
-      <li>Launched a second product line: QA/QC of installed pile geometry at solar
-      construction sites, estimating as-built deviation from spec using 3D LiDAR</li>
-      <li>Mentored junior robotics and computer vision engineers on RGB and thermal
-      anomaly detection and the robot-to-cloud data pipeline</li>
-      <li>Team named Startup of the Year at RE+ 2025</li>
-    </ul>
-  </div>
-
-  <div class="role-entry">
-    <div class="role-entry__head">
-      <h3 class="role-entry__org">University of Illinois Urbana-Champaign</h3>
-      <span class="role-entry__dates">2019 – 2025</span>
-    </div>
-    <p class="role-entry__title">Robotics PhD Researcher</p>
-    <ul>
-      <li>Established learning-based visual navigation from a monocular camera in
-      under-canopy environments, where 2D LiDAR and classical vision methods were
-      previously the state of the art</li>
-      <li>Three generations of work: end-to-end learned affordance perception feeding a
-      model-based controller (RSS 2021), semantic keypoint representations that are
-      interpretable and robust to calibration changes (RSS 2024), and self-supervised
-      test-time adaptation with vision foundation model features (IROS 2026)</li>
-      <li>Led large-scale field deployments, autonomously planting over 100 acres of cover
-      crops under the corn canopy across multi-kilometer autonomous runs</li>
-      <li>Owned the full pipeline: data collection and labeling, training, offline and
-      closed-loop field evaluation, on-robot deployment on NVIDIA Jetson, and failure
-      analysis</li>
-      <li>Published at RSS, ICRA, IROS, RA-L, and IJRR; RSS 2024 work selected as an
-      Outstanding Demo Paper Award Finalist</li>
-      <li>Advisor: <a href="http://daslab.illinois.edu/index.html#girish">Prof. Girish Chowdhary</a></li>
-    </ul>
-  </div>
-</section>
-
-<section class="section">
-  <h2 class="section__title">Selected Publications</h2>
-
-  <article class="pub">
+<section id="research" class="section">
+  <h2 class="section__title">Research</h2>
+  <p class="research-intro">I'm interested in how robots can learn and continually improve their skills through a combination of simulation and real-world experience. My current research focuses on real2sim grounding, policy evaluation in simulation, sim2real transfer, and real-world RL. My PhD research explored structured visual representations and self-supervised adaptation for robust robot navigation in unstructured environments.</p>
+  <p class="highlight-note">Selected first-author papers are highlighted.</p>
+<article class="pub featured">
     <picture>
       <source srcset="media/adacropfollow.webp" type="image/webp">
-      <img class="pub__thumb" src="media/adacropfollow.jpg" width="480" height="201" loading="lazy" decoding="async" alt="">
+      <img class="pub__thumb" src="media/adacropfollow.jpg" width="480" height="201" loading="lazy" decoding="async" alt="Figure from AdaCropFollow: Self-Supervised Test-Time Adaptation for Visual Under-Canopy Navigation">
     </picture>
     <div>
-      <p class="pub__title"><a href="papers/adacropfollow.pdf">AdaCropFollow: Self-Supervised Test-Time Adaptation for Visual Under-Canopy Navigation</a></p>
+      <p class="pub__title"><a href="AdaCropFollow/">AdaCropFollow: Self-Supervised Test-Time Adaptation for Visual Under-Canopy Navigation</a></p>
       <p class="pub__authors"><strong>Arun Narenthiran Sivakumar</strong>, Federico Magistri, Jens Behley, Cyrill Stachniss, Girish Chowdhary</p>
       <p class="pub__venue"><em>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 2026</em></p>
+      <p class="pub__summary">Self-supervised test-time adaptation of semantic keypoint models using vision foundation features and geometric priors, without labeled target-domain data.</p>
       <div class="pub__foot">
+        <a href="AdaCropFollow/">project page</a>
+        <a href="papers/adacropfollow.pdf">paper</a>
         <details class="abs">
           <summary>abstract</summary>
           <div class="abs__body"><p>Under-canopy agricultural robots can enable various applications like precise monitoring, spraying, weeding, and plant manipulation tasks throughout the growing season. Autonomous navigation under the canopy is challenging due to the degradation in accuracy of RTK-GPS and the large variability in the visual appearance of the scene over time. Prior work commonly relies on supervised learning-based perception systems, such as semantic keypoint representations, but many failures arise from the model’s inability to adapt to domain shifts during deployment in diverse field conditions. We propose a self-supervised test-time adaptation method that leverages vision foundation model features and a geometric prior-based pseudo-labeling criterion to adapt the keypoint representation. Our experiments show that with a small amount of unlabeled data, the keypoint prediction model from the source domain can be adapted in a self-supervised manner to various challenging target domains using our method on an embedded computer.</p></div>
@@ -216,17 +63,18 @@
       </div>
     </div>
   </article>
-
-  <article class="pub">
+<article class="pub featured">
     <picture>
       <source srcset="media/cropfollow-plus-plus.webp" type="image/webp">
-      <img class="pub__thumb" src="media/cropfollow-plus-plus.jpg" width="480" height="269" loading="lazy" decoding="async" alt="">
+      <img class="pub__thumb" src="media/cropfollow-plus-plus.jpg" width="480" height="269" loading="lazy" decoding="async" alt="Figure from Demonstrating CropFollow++: Robust Under-Canopy Navigation with Keypoints">
     </picture>
     <div>
       <p class="pub__title"><a href="https://www.roboticsproceedings.org/rss20/p023.pdf">Demonstrating CropFollow++: Robust Under-Canopy Navigation with Keypoints</a></p>
       <p class="pub__authors"><strong>Arun Narenthiran Sivakumar</strong>, Mateus V Gasparino, Michael McGuire, Vitor AH Higuti, M Ugur Akcal, Girish Chowdhary</p>
       <p class="pub__venue"><em>Robotics: Science and Systems (RSS) 2024</em><span class="award">Outstanding Demo Paper Award Finalist</span></p>
+      <p class="pub__summary">A structured keypoint representation that improves robustness to visual occlusion and calibration changes. Evaluated over 25 km of autonomous operation.</p>
       <div class="pub__foot">
+        <a href="https://www.roboticsproceedings.org/rss20/p023.pdf">paper</a>
         <details class="abs">
           <summary>abstract</summary>
           <div class="abs__body"><p>We present an empirically robust vision-based navigation system for under-canopy agricultural robots using semantic keypoints. Autonomous under-canopy navigation is challenging due to the tight spacing between the crop rows (∼ 0.75 m), degradation in RTK-GPS accuracy due to multipath error, and noise in LiDAR measurements from the excessive clutter. Earlier work called CropFollow addressed these challenges by proposing a learning-based visual navigation system with end-to-end perception. However, this approach has the following limitations: Lack of interpretable representation, and Sensitivity to outlier predictions during occlusion due to lack of a confidence measure. Our system, CropFollow++, introduces modular perception architecture with a learned semantic keypoint representation. This learned representation is more modular, and more interpretable than CropFollow, and provides a confidence measure to detect occlusions. CropFollow++ significantly outperformed CropFollow in terms of the number of collisions needed (13 vs. 33) in field tests spanning ∼ 1.9km each in challenging late-season fields with significant occlusions. We also deployed CropFollow++ in multiple under-canopy cover crop planting robots on a large scale (25 km in total) in various field conditions and we discuss the key lessons learned from this.</p></div>
@@ -235,17 +83,18 @@
       </div>
     </div>
   </article>
-
-  <article class="pub">
+<article class="pub featured">
     <picture>
       <source srcset="media/learned-visual-navigation.webp" type="image/webp">
-      <img class="pub__thumb" src="media/learned-visual-navigation.jpg" width="480" height="292" loading="lazy" decoding="async" alt="">
+      <img class="pub__thumb" src="media/learned-visual-navigation.jpg" width="480" height="292" loading="lazy" decoding="async" alt="Figure from Learned Visual Navigation for Under-Canopy Agricultural Robots">
     </picture>
     <div>
       <p class="pub__title"><a href="https://www.roboticsproceedings.org/rss17/p019.pdf">Learned Visual Navigation for Under-Canopy Agricultural Robots</a></p>
       <p class="pub__authors"><strong>Arun Narenthiran Sivakumar</strong>, Sahil Modi, Mateus Valverde Gasparino, Che Ellis, Andres Eduardo Baquero Velasquez, Girish Chowdhary*, Saurabh Gupta*</p>
       <p class="pub__venue"><em>Robotics: Science and Systems (RSS) 2021</em></p>
+      <p class="pub__summary">Learning visual affordances from monocular RGB and combining them with model predictive control for navigation in challenging agricultural environments.</p>
       <div class="pub__foot">
+        <a href="https://www.roboticsproceedings.org/rss17/p019.pdf">paper</a>
         <details class="abs">
           <summary>abstract</summary>
           <div class="abs__body"><p>We describe a system for visually guided autonomous navigation of under-canopy farm robots. Low-cost under-canopy robots can drive between crop rows under the plant canopy and accomplish tasks that are infeasible for over-the-canopy drones or larger agricultural equipment. However, autonomously navigating them under the canopy presents a number of challenges: unreliable GPS and LiDAR, high cost of sensing, challenging farm terrain, clutter due to leaves and weeds, and large variability in appearance over the season and across crop types. We address these challenges by building a modular system that leverages machine learning for robust and generalizable perception from monocular RGB images from low-cost cameras, and model predictive control for accurate control in challenging terrain. Our system, CropFollow, is able to autonomously drive 485 meters per intervention on average, outperforming a state-of-the-art LiDAR based system (286 meters per intervention) in extensive field testing spanning over 25 km.</p></div>
@@ -254,35 +103,18 @@
       </div>
     </div>
   </article>
-
-  <article class="pub">
-    <picture>
-      <source srcset="media/wayfast.webp" type="image/webp">
-      <img class="pub__thumb" src="media/wayfast.jpg" width="480" height="288" loading="lazy" decoding="async" alt="">
-    </picture>
-    <div>
-      <p class="pub__title"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=9839522">WayFAST: Navigation with Predictive Traversability in the Field</a></p>
-      <p class="pub__authors">Mateus V Gasparino, <strong>Arun Narenthiran Sivakumar</strong>, Yixiao Liu, Andres EB Velasquez, Vitor AH Higuti, John Rogers, Huy Tran, Girish Chowdhary</p>
-      <p class="pub__venue"><em>IEEE Robotics and Automation Letters (RA-L) 2022</em></p>
-      <div class="pub__foot">
-        <details class="abs">
-          <summary>abstract</summary>
-          <div class="abs__body"><p>We present a self-supervised approach for learning to predict traversable paths for wheeled mobile robots that require good traction to navigate. Our algorithm, termed WayFAST (Waypoint Free Autonomous Systems for Traversability), uses RGB and depth data, along with navigation experience, to autonomously generate traversable paths in outdoor unstructured environments. Our key inspiration is that traction can be estimated for rolling robots using kinodynamic models. Using traction estimates provided by an online receding horizon estimator, we are able to train a traversability prediction neural network in a self-supervised manner, without requiring heuristics utilized by previous methods. We demonstrate the effectiveness of WayFAST through extensive field testing in varying environments, ranging from sandy dry beaches to forest canopies and snow covered grass fields. Our results clearly demonstrate that WayFAST can learn to avoid geometric obstacles as well as untraversable terrain, such as snow, which would be difficult to avoid with sensors that provide only geometric data, such as LiDAR. Furthermore, we show that our training pipeline based on online traction estimates is more data-efficient than other heuristic-based methods.</p></div>
-        </details>
-      </div>
-    </div>
-  </article>
-
-  <article class="pub">
+<article class="pub">
     <picture>
       <source srcset="media/wayfaster.webp" type="image/webp">
-      <img class="pub__thumb" src="media/wayfaster.jpg" width="480" height="315" loading="lazy" decoding="async" alt="">
+      <img class="pub__thumb" src="media/wayfaster.jpg" width="480" height="315" loading="lazy" decoding="async" alt="Figure from WayFASTER: A Self-Supervised Traversability Prediction for Increased Navigation Awareness">
     </picture>
     <div>
       <p class="pub__title"><a href="https://arxiv.org/pdf/2402.00683">WayFASTER: A Self-Supervised Traversability Prediction for Increased Navigation Awareness</a></p>
       <p class="pub__authors">Mateus V Gasparino, <strong>Arun Narenthiran Sivakumar</strong>, Girish Chowdhary</p>
       <p class="pub__venue"><em>IEEE International Conference on Robotics and Automation (ICRA) 2024</em></p>
+      <p class="pub__summary">Temporal fusion of RGB-D observations and robot pose for self-supervised traversability prediction beyond the currently visible scene.</p>
       <div class="pub__foot">
+        <a href="https://arxiv.org/pdf/2402.00683">paper</a>
         <details class="abs">
           <summary>abstract</summary>
           <div class="abs__body"><p>Accurate and robust navigation in unstructured environments requires fusing data from multiple sensors. Such fusion ensures that the robot is better aware of its surroundings, including areas of the environment that are not immediately visible but were visible at a different time. To solve this problem, we propose a method for traversability prediction in challenging outdoor environments using a sequence of RGB and depth images fused with pose estimations. Our method, termed WayFASTER (Waypoints-Free Autonomous System for Traversability with Enhanced Robustness), uses experience data recorded from a receding horizon estimator to train a self-supervised neural network for traversability prediction, eliminating the need for heuristics. Our experiments demonstrate that our method excels at avoiding obstacles, and correctly detects that traversable terrains, such as tall grass, can be navigable. By using a sequence of images, WayFASTER significantly enhances the robot&#x27;s awareness of its surroundings, enabling it to predict the traversability of terrains that are not immediately visible. This enhanced awareness contributes to better navigation performance in environments where such predictive capabilities are essential.</p></div>
@@ -290,17 +122,18 @@
       </div>
     </div>
   </article>
-
-  <article class="pub">
+<article class="pub">
     <picture>
       <source srcset="media/cropnav.webp" type="image/webp">
-      <img class="pub__thumb" src="media/cropnav.jpg" width="480" height="275" loading="lazy" decoding="async" alt="">
+      <img class="pub__thumb" src="media/cropnav.jpg" width="480" height="275" loading="lazy" decoding="async" alt="Figure from CropNav: A Framework for Autonomous Navigation in Real Farms">
     </picture>
     <div>
       <p class="pub__title"><a href="https://arxiv.org/pdf/2411.10974">CropNav: A Framework for Autonomous Navigation in Real Farms</a></p>
       <p class="pub__authors">Mateus V Gasparino, Vitor AH Higuti, <strong>Arun Narenthiran Sivakumar</strong>, Andres EB Velasquez, Marcelo Becker, Girish Chowdhary</p>
       <p class="pub__venue"><em>IEEE International Conference on Robotics and Automation (ICRA) 2023</em></p>
+      <p class="pub__summary">A navigation framework that switches between GPS and row-following and recovers from navigation failures in real farms.</p>
       <div class="pub__foot">
+        <a href="https://arxiv.org/pdf/2411.10974">paper</a>
         <details class="abs">
           <summary>abstract</summary>
           <div class="abs__body"><p>Small robots that can operate under the plant canopy can enable new possibilities in agriculture. However, unlike larger autonomous tractors, autonomous navigation for such under canopy robots remains an open challenge because Global Navigation Satellite System (GNSS) is unreliable under the plant canopy. We present a hybrid navigation system that autonomously switches between different sets of sensing modalities to enable full field navigation, both inside and outside of crop. By choosing the appropriate path reference source, the robot can accommodate for loss of GNSS signal quality and leverage row-crop structure to autonomously navigate. However, such switching can be tricky and difficult to execute over scale. Our system provides a solution by automatically switching between an exteroceptive sensing based system, such as Light Detection And Ranging (LiDAR) row-following navigation and waypoints path tracking. In addition, we show how our system can detect when the navigate fails and recover automatically extending the autonomous time and mitigating the necessity of human intervention. Our system shows an improvement of about 750 m per intervention over GNSS-based navigation and 500 m over row following navigation.</p></div>
@@ -308,17 +141,34 @@
       </div>
     </div>
   </article>
-
+<article class="pub">
+    <picture>
+      <source srcset="media/wayfast.webp" type="image/webp">
+      <img class="pub__thumb" src="media/wayfast.jpg" width="480" height="288" loading="lazy" decoding="async" alt="Figure from WayFAST: Navigation with Predictive Traversability in the Field">
+    </picture>
+    <div>
+      <p class="pub__title"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=9839522">WayFAST: Navigation with Predictive Traversability in the Field</a></p>
+      <p class="pub__authors">Mateus V Gasparino, <strong>Arun Narenthiran Sivakumar</strong>, Yixiao Liu, Andres EB Velasquez, Vitor AH Higuti, John Rogers, Huy Tran, Girish Chowdhary</p>
+      <p class="pub__venue"><em>IEEE Robotics and Automation Letters (RA-L) 2022</em></p>
+      <p class="pub__summary">Learning terrain traversability from the robot’s own experience, using traction estimates as self-supervision.</p>
+      <div class="pub__foot">
+        <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=9839522">paper</a>
+        <details class="abs">
+          <summary>abstract</summary>
+          <div class="abs__body"><p>We present a self-supervised approach for learning to predict traversable paths for wheeled mobile robots that require good traction to navigate. Our algorithm, termed WayFAST (Waypoint Free Autonomous Systems for Traversability), uses RGB and depth data, along with navigation experience, to autonomously generate traversable paths in outdoor unstructured environments. Our key inspiration is that traction can be estimated for rolling robots using kinodynamic models. Using traction estimates provided by an online receding horizon estimator, we are able to train a traversability prediction neural network in a self-supervised manner, without requiring heuristics utilized by previous methods. We demonstrate the effectiveness of WayFAST through extensive field testing in varying environments, ranging from sandy dry beaches to forest canopies and snow covered grass fields. Our results clearly demonstrate that WayFAST can learn to avoid geometric obstacles as well as untraversable terrain, such as snow, which would be difficult to avoid with sensors that provide only geometric data, such as LiDAR. Furthermore, we show that our training pipeline based on online traction estimates is more data-efficient than other heuristic-based methods.</p></div>
+        </details>
+      </div>
+    </div>
+  </article>
 </section>
-
 <section class="section all-pubs">
-  <h2 class="section__title">All Publications</h2>
+  <h2 class="section__title">Publication List</h2>
 
-  <p class="all-pubs__note">Complete and continuously updated record on
+  <p class="all-pubs__note">For a continuously updated record, see
   <a href="https://scholar.google.com/citations?user=peIOOn8AAAAJ&amp;hl=en">Google Scholar</a>.</p>
 
-  <div class="pub-group">
-    <h3>Conference</h3>
+  <details class="pub-group">
+    <summary>Conference papers</summary>
     <ul class="pub-list">
       <li>
         <p class="pub__title"><a href="papers/adacropfollow.pdf">AdaCropFollow: Self-Supervised Test-Time Adaptation for Visual Under-Canopy Navigation</a></p>
@@ -351,10 +201,10 @@
         <p class="pub__venue"><em>Robotics: Science and Systems (RSS) 2021</em></p>
       </li>
     </ul>
-    </div>
+  </details>
 
-  <div class="pub-group">
-    <h3>Journal</h3>
+  <details class="pub-group">
+    <summary>Journal papers</summary>
     <ul class="pub-list">
       <li>
         <p class="pub__title"><a href="https://ieeexplore.ieee.org/abstract/document/10517454">W-RIZZ: A Weakly-Supervised Framework for Relative Traversability Estimation in Mobile Robotics</a></p>
@@ -412,10 +262,10 @@
         <p class="pub__venue"><em>Frontiers in Plant Science 2018</em></p>
       </li>
     </ul>
-    </div>
+  </details>
 
-  <div class="pub-group">
-    <h3>Workshop</h3>
+  <details class="pub-group">
+    <summary>Workshop papers</summary>
     <ul class="pub-list">
       <li>
         <p class="pub__title"><a href="https://arxiv.org/abs/2408.03059">Learning to Turn: Diffusion Imitation for Robust Row Turning in Under-Canopy Robots</a></p>
@@ -433,44 +283,26 @@
         <p class="pub__venue"><em>RSS 2024 Workshop on Navigation &amp; Mobile Manipulation in Challenging and Cluttered Natural Environments</em></p>
       </li>
     </ul>
-    </div>
+  </details>
 </section>
-
-<footer class="site-footer">
-  <p>Built as static HTML and CSS. Source on
-  <a href="https://github.com/ansivakumar/ansivakumar.github.io">GitHub</a>.</p>
-</footer>
-
-</div>
-
-<script>
-// Loop the deployment clip without an autoplay attribute, so it can be held
-// back for prefers-reduced-motion and only fetched once it is actually on
-// screen. If the visitor touches the controls, hand the clip over to them and
-// stop steering it.
-(function () {
-  var v = document.getElementById('deploy-clip');
-  if (!v || !window.IntersectionObserver || !window.matchMedia) return;
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-  var handedOver = false;
-  ['click', 'keydown'].forEach(function (e) {
-    v.addEventListener(e, function () { handedOver = true; });
-  });
-
-  new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (handedOver) return;
-      if (entry.isIntersecting) {
-        v.preload = 'auto';
-        var p = v.play();
-        if (p) p.catch(function () {});   // blocked autoplay just leaves the poster up
-      } else if (!v.paused) {
-        v.pause();
-      }
-    });
-  }, { threshold: 0.2 }).observe(v);
-})();
-</script>
-</body>
-</html>
+<section class="section experience" id="experience">
+  <h2 class="section__title">Experience</h2>
+  <div class="experience-entry">
+    <div class="experience-head"><strong><a href="https://industrialnext.ai/">Industrial Next</a></strong><span>2026 – present</span></div>
+    <div class="experience-role">Member of Technical Staff</div>
+    <p>Robot learning and Real2Sim2Real for contact-rich manipulation.</p>
+  </div>
+  <div class="experience-entry">
+    <div class="experience-head"><strong><a href="https://aonics.ai/">Aonics</a> (formerly TerraWise)</strong><span>2025 – 2026</span></div>
+    <div class="experience-role">Founding Engineer, Robotics &amp; Autonomy</div>
+    <p>Employee #1. Built the autonomy stack for solar inspection robots and an Isaac Sim evaluation framework; led 3D LiDAR-based construction QA/QC.</p>
+  </div>
+  <div class="experience-entry">
+    <div class="experience-head"><strong><a href="https://illinois.edu/">University of Illinois Urbana-Champaign</a></strong><span>2019 – 2025</span></div>
+    <div class="experience-role">PhD Researcher, Computer Science</div>
+    <p>Learning-based visual navigation, from learned affordances to semantic keypoints and self-supervised adaptation. Validated on over 100 acres of farmland; reduced collision rates by 60% on commercial robots.</p>
+  </div>
+</section>
+<footer><a href="https://github.com/ansivakumar/ansivakumar.github.io">Website source</a> · Academic homepage layout inspired by <a href="https://jonbarron.info/">Jon Barron</a>.</footer>
+</main>
+</body></html>

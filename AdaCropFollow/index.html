@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.arunnarenthiran.com/AdaCropFollow/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AdaCropFollow: Self-Supervised Test-Time Adaptation for Visual Under-Canopy Navigation">
+<meta property="og:description" content="Self-supervised test-time adaptation for visual under-canopy navigation using geometric priors and frozen vision foundation features. IROS 2026.">
+<meta property="og:url" content="https://www.arunnarenthiran.com/AdaCropFollow/">
+<meta property="og:image" content="https://www.arunnarenthiran.com/AdaCropFollow/assets/teaser.webp">
+<meta name="twitter:card" content="summary_large_image">
+<title>AdaCropFollow: Self-Supervised Test-Time Adaptation</title>
+<meta name="description" content="Self-supervised test-time adaptation for visual under-canopy navigation using geometric priors and frozen vision foundation features. IROS 2026.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>AdaCropFollow: Self-Supervised Test-Time Adaptation<br class="desktop-break"> for Visual Under-Canopy Navigation</h1>
+  <div class="authors">
+    <span><a href="../">Arun Narenthiran Sivakumar</a><sup>1</sup></span>
+    <span><a href="https://www.ipb.uni-bonn.de/people/federico-magistri/">Federico Magistri</a><sup>2</sup></span>
+    <span><a href="https://www.ipb.uni-bonn.de/people/jens-behley/index.html">Jens Behley</a><sup>2</sup></span>
+    <span><a href="https://www.ipb.uni-bonn.de/people/cyrill-stachniss/">Cyrill Stachniss</a><sup>2,3</sup></span>
+    <span><a href="http://daslab.illinois.edu/index.html#girish">Girish Chowdhary</a><sup>1</sup></span>
+  </div>
+  <div class="affiliations">
+    <p><sup>1</sup> Field Robotics Engineering and Sciences Hub (FRESH), University of Illinois Urbana-Champaign</p>
+    <p><sup>2</sup> Center for Robotics, University of Bonn, Germany</p>
+    <p><sup>3</sup> Lamarr Institute for Machine Learning and Artificial Intelligence, Germany</p>
+  </div>
+  <p class="venue">IROS 2026</p>
+  <nav class="project-links" aria-label="Paper and related projects"><a href="assets/paper.pdf">Paper</a><span>|</span><a href="assets/iros2026-slides.pdf">Slides</a><span>|</span><a href="#overview">Method</a><span>|</span><a href="#results">Results</a><span>|</span><a href="#citation">BibTeX</a></nav>
+</header>
+
+<figure class="teaser">
+  <a href="assets/teaser.webp"><img src="assets/teaser.webp" alt="Under-canopy robots navigating visually diverse crop rows and examples of semantic crop-row keypoints." width="784" height="328"></a>
+  <figcaption>Under-canopy navigation across changing visual conditions. Semantic keypoints represent the vanishing point and the two crop-row intercepts.</figcaption>
+</figure>
+
+<section class="abstract">
+  <h2>Abstract</h2>
+  <p>Autonomous under-canopy navigation is challenging due to unreliable RTK-GPS and large variations in visual appearance across field conditions. While CropFollow++ uses learned semantic keypoints to navigate crop rows, its frozen perception model struggles under significant domain shift. We propose AdaCropFollow, a self-supervised test-time adaptation method that uses a geometric prior based on crop-row structure to generate reliable pseudo-labels. We leverage a frozen DINOv3 vision backbone and adapt only the lightweight keypoint decoder. Our experiments show that the model can adapt to diverse target domains using a small amount of unlabeled data and compute available onboard the robot.</p>
+</section>
+
+<section class="video-section" id="video">
+  <h2>Video</h2>
+  <figure class="demo">
+    <video controls playsinline muted loop preload="metadata" poster="assets/qualitative-poster.webp" aria-label="AdaCropFollow qualitative evaluation before and after adaptation in four target domains">
+      <source src="assets/qualitative-comparison.mp4" type="video/mp4">
+      <a href="assets/qualitative-comparison.mp4">Download the comparison video</a>.
+    </video>
+    <figcaption>Qualitative evaluation: predictions before (top) and after (bottom) adaptation in four target domains.</figcaption>
+  </figure>
+</section>
+
+<section id="overview">
+  <h2>AdaCropFollow Overview</h2>
+  <p>Given an image from the target domain, we predict semantic keypoints and use the known crop-row geometry to select and correct pseudo-labels. These are used to iteratively adapt the decoder while keeping the DINOv3 backbone frozen.</p>
+  <figure class="method">
+    <a href="assets/method.webp"><img src="assets/method.webp" alt="AdaCropFollow method: source-domain supervised training; target-domain predictions filtered and corrected using geometric priors; iterative decoder adaptation." width="1280" height="720"></a>
+    <figcaption>Source-domain training and geometric prior-based target-domain adaptation.</figcaption>
+  </figure>
+</section>
+
+<section id="results">
+  <h2>Results</h2>
+  <p>We adapt using 1,000 unlabeled images per domain and evaluate on held-out annotated images from three corn environments and an orchard. AdaCropFollow reduces distance-ratio error by 28–62% over the best adaptation baseline across the corn domains.</p>
+  <div class="table-wrap" tabindex="0" aria-label="Results table, horizontally scrollable on small screens">
+  <table>
+    <caption>Navigation errors in the four target domains. Lower is better; H = heading (rad), D = distance ratio (unitless). Adapted from Table I.</caption>
+    <thead><tr><th rowspan="2" scope="col">Method</th><th colspan="2" scope="colgroup">Corn 1</th><th colspan="2" scope="colgroup">Corn 2</th><th colspan="2" scope="colgroup">Corn 3</th><th colspan="2" scope="colgroup">Orchard</th></tr>
+    <tr><th scope="col">H</th><th scope="col">D</th><th scope="col">H</th><th scope="col">D</th><th scope="col">H</th><th scope="col">D</th><th scope="col">H</th><th scope="col">D</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">CropFollow</th><td>0.093</td><td>0.133</td><td>0.109</td><td>0.153</td><td>0.050</td><td>0.152</td><td>0.180</td><td>0.186</td></tr>
+      <tr><th scope="row">CropFollow++</th><td>0.119</td><td>0.263</td><td>0.113</td><td>0.179</td><td>0.058</td><td>0.232</td><td>0.185</td><td>0.452</td></tr>
+      <tr><th scope="row">TENT</th><td><strong>0.026</strong></td><td>0.208</td><td><strong>0.026</strong></td><td>0.133</td><td>0.030</td><td>0.110</td><td>0.043</td><td>0.128</td></tr>
+      <tr><th scope="row">MixMatch</th><td>0.027</td><td>0.208</td><td>0.031</td><td>0.074</td><td><strong>0.025</strong></td><td>0.105</td><td>0.034</td><td><strong>0.054</strong></td></tr>
+      <tr class="ours"><th scope="row">AdaCropFollow</th><td>0.027</td><td><strong>0.080</strong></td><td>0.027</td><td><strong>0.051</strong></td><td>0.033</td><td><strong>0.076</strong></td><td><strong>0.033</strong></td><td>0.087</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+
+<section id="citation">
+  <h2>Paper</h2>
+  <div class="paper">
+    <a href="assets/paper.pdf"><img src="assets/paper-cover.png" alt="First page of AdaCropFollow paper" width="150"></a>
+    <div><p>Arun Narenthiran Sivakumar, Federico Magistri, Jens Behley, Cyrill Stachniss, and Girish Chowdhary.<br><strong>AdaCropFollow: Self-Supervised Test-Time Adaptation for Visual Under-Canopy Navigation.</strong><br>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026.</p><a href="assets/paper.pdf">PDF</a></div>
+  </div>
+  <div class="bib"><button id="copy" type="button">Copy BibTeX</button><pre id="bibtex">@inproceedings{sivakumar2026adacropfollow,
+  title     = {AdaCropFollow: Self-Supervised Test-Time Adaptation
+               for Visual Under-Canopy Navigation},
+  author    = {Sivakumar, Arun Narenthiran and Magistri, Federico
+               and Behley, Jens and Stachniss, Cyrill
+               and Chowdhary, Girish},
+  booktitle = {IEEE/RSJ International Conference on Intelligent
+               Robots and Systems (IROS)},
+  year      = {2026}
+}</pre></div>
+</section>
+<section class="related">
+  <p>Related work: <a href="https://www.arunnarenthiran.com/learned-visual-navigation/">CropFollow (RSS 2021)</a> &nbsp;|&nbsp; <a href="https://www.arunnarenthiran.com/KeypointCropFollow/">CropFollow++ (RSS 2024)</a></p>
+</section>
+<section class="ack">
+  <h2>Acknowledgements</h2>
+  <p>This work was supported in part by AIFARMS #1024178, NSF-USDA COALESCE #2021-67021-34418, NSF NRI 2.0 NIFA #2021-67021-33449, USDA grants iCOVER (#NR233A750004G066), iFARM (#2022-77038-37306), and NSF STTR #1951250.</p>
+</section>
+<footer><a href="../">Arun Narenthiran Sivakumar</a></footer>
+</main>
+<script>
+document.querySelector('#copy').addEventListener('click',async function(){
+  try{await navigator.clipboard.writeText(document.querySelector('#bibtex').textContent);this.textContent='Copied';setTimeout(()=>this.textContent='Copy BibTeX',1600)}
+  catch(e){const range=document.createRange();range.selectNodeContents(document.querySelector('#bibtex'));const sel=getSelection();sel.removeAllRanges();sel.addRange(range);this.textContent='Selected; use Copy'}
+});
+</script>
+</body>
+</html>
